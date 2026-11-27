@@ -122,10 +122,10 @@ const Footer = () => {
               <li className="flex items-center gap-3">
                 <IoMailOutline size={18} className="shrink-0" />
                 <a
-                  href="mailto:concierge@chronos.ae"
+                  href="mailto:shipping@venicevision.com"
                   className="break-all hover:opacity-100 transition-opacity"
                 >
-                  concierge@chronos.ae
+                  shipping@venicevision.com
                 </a>
               </li>
             </ul>

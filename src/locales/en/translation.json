@@ -254,7 +254,16 @@
       "size": "Size",
       "color": "Color",
       "frame": "Frame",
-      "buy_now": "BUY NOW"
+      "buy_now": "BUY NOW",
+      "from": "From",
+      "variant": "OPTIONS",
+      "select_size": "Please select a size.",
+      "sold_out": "Sold out",
+      "only_left": "Only {{count}} left",
+      "in_stock": "In stock",
+      "out_of_stock": "Out of Stock",
+      "out_of_stock_desc": "This item is currently unavailable.",
+      "stock_alert": "Stock Alert"
     },
     "product_tabs": {
       "description": "DESCRIPTION",
@@ -266,7 +275,7 @@
       "success_msg": "Thank you! Your review has been submitted.",
       "error_submit": "Failed to submit. Please try again.",
       "no_description": "No description available.",
-      "spec_available_1": "{{count}} specification available",
+      "spec_available_one": "{{count}} specification available",
       "spec_available_other": "{{count}} specifications available",
       "category": "Category",
       "subcategory": "Sub-category",
@@ -298,8 +307,8 @@
   "policies": {
     "back_to_home": "Back to Home",
     "legal": "Legal",
-    "last_updated": "Last updated: January 2026",
-    "effective_date": "Effective Date: January 2026",
+    "last_updated": "Last Updated: November 26, 2026",
+    "effective_date": "Effective Date: November 2026",
     "privacy_title": "Privacy Policy",
     "terms_title": "Terms of Service",
     "shipping_title": "Shipping Policy",
@@ -309,25 +318,26 @@
         {
           "title": "Introduction",
           "content": [
-            "Chronos LLC (\"Chronos\", \"we\", \"our\", or \"us\") is committed to protecting your personal information and your right to privacy. This Privacy Policy describes how we collect, use, disclose, and safeguard your information when you visit our website or make a purchase from us.",
-            "Please read this policy carefully. If you disagree with its terms, please discontinue use of our site."
+            "At Chronos Gallery (“we”, “our”, or “us”), we respect your privacy and are committed to protecting your personal information.",
+            "This Privacy Policy explains how we collect, use, and share information when you visit our website, contact us, or place an order."
           ]
         },
         {
           "title": "Information We Collect",
           "content": [
-            "When you place an order or contact us, we may collect:"
+            "When you use our website or place an order, we may collect:"
           ],
           "list": [
             "Full name",
-            "Billing and shipping address",
             "Email address",
             "Phone number",
-            "Order details",
-            "Payment confirmation (processed securely via third-party payment providers)"
+            "Billing and shipping addresses",
+            "Order and purchase details",
+            "Information provided when contacting customer support"
           ],
           "post_content": [
-            "We may also automatically collect basic technical data such as IP address, browser type, and usage information to improve our website performance."
+            "We may also collect basic technical information, such as IP address, browser type, and website usage data.",
+            "Payments are handled through third-party payment service providers."
           ]
         },
         {
@@ -336,44 +346,58 @@
             "We use your information to:"
           ],
           "list": [
-            "Process and fulfill your orders",
+            "Process and fulfill orders",
             "Arrange shipping and delivery",
-            "Communicate with you regarding purchases",
+            "Communicate with you about your purchases",
             "Provide customer support",
-            "Improve our services and website experience",
-            "Prevent fraudulent activity"
+            "Improve our website and services",
+            "Prevent fraudulent activity",
+            "Comply with applicable legal obligations"
           ]
         },
         {
           "title": "Sharing of Information",
           "content": [
-            "We may share necessary information with:"
-          ],
-          "list": [
-            "Payment processors",
-            "Shipping and logistics partners",
-            "Website hosting providers (such as Shopify)"
+            "We may share necessary information with trusted service providers, including payment processors, shipping and logistics companies, and website technology providers, to operate our business and fulfill customer orders."
           ],
           "post_content": [
-            "We do not sell or trade your personal information."
+            "We do not sell your personal information."
           ]
         },
         {
           "title": "Cookies",
           "content": [
-            "Our website uses cookies to enhance your browsing experience and analyze website performance. You may disable cookies through your browser settings if preferred."
+            "Our website may use cookies to support essential functions, improve browsing experience, and understand website performance.",
+            "You can manage cookies through your browser settings. Where required by law, consent will be requested for non-essential cookies."
           ]
         },
         {
           "title": "Data Security",
           "content": [
-            "We implement appropriate security measures to protect your personal information. However, no online transmission can be guaranteed as completely secure."
+            "We take reasonable measures to protect personal information. However, no online system or method of data transmission can be guaranteed to be completely secure."
           ]
         },
         {
-          "title": "Contact",
+          "title": "Data Retention and Privacy Rights",
           "content": [
-            "For any questions regarding this Privacy Policy, please contact us at:"
+            "We retain personal information as necessary to provide our services and meet applicable legal requirements.",
+            "Subject to applicable laws, you may request access to, correction of, or deletion of your personal information by contacting us."
+          ]
+        },
+        {
+          "title": "Changes to This Policy",
+          "content": [
+            "We may update this Privacy Policy when necessary. Any updates will be published on this page."
+          ]
+        },
+        {
+          "title": "Contact Us",
+          "content": [
+            "For questions regarding this Privacy Policy, please contact:",
+            "Chronos Gallery",
+            "Dubai, United Arab Emirates",
+            "Email: shipping@venicevision.com",
+            "Website: https://chronosgallery.com"
           ]
         }
       ]
@@ -381,82 +405,96 @@
     "terms": {
       "sections": [
         {
-          "title": "Agreement to Terms",
+          "title": "1. Agreement to Terms",
           "content": [
-            "By accessing or using the Chronos website (\"Site\") or purchasing any product from us, you agree to be bound by these Terms of Service (\"Terms\"). If you do not agree, please refrain from using our Site or services.",
-            "These Terms are governed by the laws of the United Arab Emirates and the emirate of Dubai. Any disputes shall be subject to the exclusive jurisdiction of the Dubai courts."
+            "Welcome to Chronos Gallery. By accessing our website or placing an order, you agree to these Terms of Service.",
+            "These terms are governed by the applicable laws of the United Arab Emirates. Any disputes shall be subject to the jurisdiction of the competent courts of Dubai, subject to applicable mandatory laws."
           ]
         },
         {
-          "title": "Use of the Site",
+          "title": "2. Use of the Site",
           "content": [
-            "You agree to use the Site only for lawful purposes and in a manner that does not infringe the rights of others. Specifically, you must not:"
-          ],
-          "list": [
-            "Use the Site in any way that violates applicable local, national, or international laws",
-            "Transmit unsolicited or unauthorised advertising or promotional material",
-            "Attempt to gain unauthorised access to any part of the Site or its systems",
-            "Use automated tools to scrape, crawl, or extract data from the Site",
-            "Impersonate any person or misrepresent your identity or affiliation"
+            "You agree to use our website only for lawful purposes. Unauthorized access, fraudulent activities, misuse of website content, or any activity that may disrupt our services is prohibited.",
+            "We reserve the right to restrict access where reasonably necessary to protect our website, customers, and business."
           ]
         },
         {
-          "title": "Account Registration",
+          "title": "3. Account Registration",
           "content": [
-            "To access certain features you may be required to create an account. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account. You agree to notify us immediately of any unauthorised use of your account at concierge@chronos.ae."
+            "Customers may purchase products as guests or create an account.",
+            "Customers who create an account are responsible for maintaining the confidentiality of their login credentials and notifying us of any suspected unauthorized access."
           ]
         },
         {
-          "title": "Products and Pricing",
+          "title": "4. Products and Pricing",
           "content": [
-            "All products displayed on the Site are subject to availability. We reserve the right to discontinue any product at any time without notice.",
-            "Prices are listed in UAE Dirhams (AED) and are inclusive of applicable VAT unless otherwise stated. We reserve the right to modify prices at any time. Price changes will not affect orders that have already been confirmed.",
-            "While we strive to ensure all product descriptions and images are accurate, minor variations may occur. Product images are for illustrative purposes and actual products may vary slightly in colour and appearance."
+            "We aim to provide accurate product descriptions, images, availability, and pricing.",
+            "Product availability may change without notice. Images are provided for reference, and minor differences in appearance or color may occur due to lighting or screen settings.",
+            "Prices are displayed in the selected currency and include applicable VAT where stated. Shipping charges, where applicable, are calculated separately.",
+            "We reserve the right to correct genuine pricing or product information errors, subject to applicable consumer protection laws."
           ]
         },
         {
-          "title": "Orders and Payment",
+          "title": "5. Orders and Payment",
           "content": [
-            "Placing an order constitutes an offer to purchase. We reserve the right to decline or cancel any order at our discretion, including in cases of pricing errors, suspected fraud, or stock unavailability. You will be notified promptly and any payment received will be fully refunded.",
-            "By providing payment details, you confirm that you are authorised to use the payment method and that the information provided is accurate."
+            "Orders are subject to availability, payment authorization, and confirmation.",
+            "We may decline or cancel orders where reasonably necessary due to stock unavailability, payment issues, suspected fraud, or genuine pricing errors, subject to applicable laws.",
+            "Where a confirmed order is cancelled by us and a refund is due, the applicable amount will be refunded through the original payment method or another agreed method, subject to the payment provider’s processing procedures.",
+            "Certain products may require direct contact through WhatsApp to arrange purchasing, payment, and special delivery."
           ]
         },
         {
-          "title": "Returns and Refunds",
+          "title": "6. Returns, Exchanges and Refunds",
           "content": [
-            "We accept returns within 7 days of delivery, provided the item is in its original, unused condition with all packaging and accompanying documentation intact. To initiate a return, please contact our concierge team.",
-            "Bespoke, personalised, or made-to-order pieces are non-returnable unless they arrive damaged or faulty.",
-            "Approved refunds will be processed in up to 10 business days to the original payment method."
+            "Customers are requested to report any visible damage, defects, or incorrect items within 48 hours of delivery, preferably with supporting photographs.",
+            "Products that are defective, damaged upon delivery, or materially different from the confirmed order will be reviewed and handled in accordance with applicable consumer protection laws.",
+            "Size Exchanges: Customers may request a size exchange, subject to product availability and the item being unused, in its original condition, and accompanied by its original packaging and accessories.",
+            "Where the correct size was supplied but does not fit, the customer is responsible for the applicable return and replacement shipping costs.",
+            "Where an incorrect item or size was supplied due to our error, we will arrange an appropriate remedy without charging the customer for correcting that error.",
+            "Returns or refunds solely due to a change of mind or personal preference are generally not accepted, except where required by applicable law.",
+            "Customized, personalized, or specially ordered products may be subject to additional return restrictions where permitted by law.",
+            "The 48-hour reporting request does not limit any mandatory consumer rights relating to defects or non-conforming products.",
+            "Approved refunds will be processed in accordance with applicable laws and the relevant payment provider’s procedures."
           ]
         },
         {
-          "title": "Intellectual Property",
+          "title": "7. Intellectual Property",
           "content": [
-            "All content on this Site — including text, images, logos, designs, and software — is the exclusive intellectual property of Chronos LLC or its licensors and is protected by UAE and international copyright laws. Unauthorised reproduction or use of any content is strictly prohibited."
+            "The website’s original content, design, and materials are owned by or licensed to Chronos Gallery.",
+            "Third-party brand names, trademarks, and logos remain the property of their respective owners. Their appearance on our website does not imply any official affiliation or endorsement.",
+            "Unauthorized reproduction or commercial use of protected website content is prohibited."
           ]
         },
         {
-          "title": "Limitation of Liability",
+          "title": "8. Limitation of Liability",
           "content": [
-            "To the fullest extent permitted by law, Chronos shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the Site or any products purchased. Our total liability in connection with any claim shall not exceed the amount paid by you for the relevant product."
+            "To the extent permitted by applicable law, Chronos Gallery shall not be liable for indirect or consequential losses arising from the use of the website.",
+            "Nothing in these Terms excludes or limits any liability or consumer rights that cannot legally be excluded or limited."
           ]
         },
         {
-          "title": "Disclaimers",
+          "title": "9. Disclaimers",
           "content": [
-            "The Site and its content are provided on an \"as is\" and \"as available\" basis without any warranties of any kind, either express or implied. We do not warrant that the Site will be error-free, uninterrupted, or free of viruses or other harmful components."
+            "We make reasonable efforts to maintain accurate website information and reliable services.",
+            "However, website availability may occasionally be affected by maintenance, technical issues, or circumstances beyond our reasonable control.",
+            "Nothing in this section limits statutory rights relating to purchased products."
           ]
         },
         {
-          "title": "Changes to Terms",
+          "title": "10. Changes to Terms",
           "content": [
-            "We reserve the right to update or modify these Terms at any time. Changes will take effect upon posting to the Site. Continued use of the Site following any changes constitutes your acceptance of the revised Terms."
+            "We may update these Terms of Service when necessary. Updated terms will be published on this page with the relevant revision date.",
+            "Changes will not retrospectively remove rights arising from previously confirmed orders."
           ]
         },
         {
-          "title": "Contact",
+          "title": "11. Contact",
           "content": [
-            "For any questions regarding these Terms, please contact us at concierge@chronos.ae or at our registered office:"
+            "For questions regarding these Terms of Service, please contact:",
+            "Chronos Gallery",
+            "Dubai, United Arab Emirates",
+            "Email: shipping@venicevision.com",
+            "Website: https://chronosgallery.com"
           ]
         }
       ]
@@ -527,42 +565,60 @@
     "legal_notice": {
       "sections": [
         {
-          "title": "Website Content",
+          "title": "1. Website Information",
           "content": [
-            "All content on this website, including text, images, product visuals, and design elements, is presented for informational and commercial purposes.",
-            "Unauthorized copying, reproduction, or distribution of website materials is not permitted."
+            "Chronos Gallery is an independent online retail platform offering a curated selection of products sourced from international suppliers.",
+            "Products may be sourced and shipped from different countries, including China, depending on availability and supplier arrangements."
           ]
         },
         {
-          "title": "Brand References",
+          "title": "2. Website Content",
           "content": [
-            "Any brand names or references appearing on this website are used strictly for descriptive purposes. All trademarks remain the property of their respective owners.",
-            "Chronos is an independent retailer and is not affiliated with, endorsed by, or officially associated with any trademark owner, and that all brand names and trademarks are used solely for product identification purposes."
+            "All original website content, including text, layouts, graphics, and design elements owned by Chronos Gallery, is protected by applicable intellectual property laws.",
+            "Unauthorized copying, reproduction, or distribution of protected content is prohibited."
           ]
         },
         {
-          "title": "Disclaimer",
+          "title": "3. Brand References and Intellectual Property",
           "content": [
-            "All products are presented as curated luxury pieces. We strive to provide accurate descriptions and visuals; however, slight variations may occur.",
-            "Chronos shall not be held liable for any indirect or consequential damages resulting from the use of this website."
+            "All third-party brand names, trademarks, logos, and other intellectual property remain the property of their respective owners.",
+            "Chronos Gallery is an independent retailer and is not affiliated with, sponsored by, endorsed by, or officially associated with any third-party brand unless expressly stated.",
+            "References to third-party brands do not imply that the products are authentic, officially licensed, or authorized by the respective trademark owners."
           ]
         },
         {
-          "title": "Governing Law",
+          "title": "4. Product Information and Disclaimer",
           "content": [
-            "This website and its use shall be governed in accordance with the laws of the United Arab Emirates."
+            "Chronos Gallery aims to provide accurate product descriptions, images, specifications, and pricing.",
+            "Product appearance, colors, and details may vary slightly due to photography, display settings, or manufacturing variations.",
+            "Customers are encouraged to review product information carefully before placing an order.",
+            "Nothing in this Legal Notice limits any mandatory consumer rights or legal protections."
           ]
         },
         {
-          "title": "Updates",
+          "title": "5. Governing Law",
           "content": [
-            "Chronos reserves the right to update this Legal Notice at any time without prior notice."
+            "This website is operated from the United Arab Emirates and is subject to applicable UAE laws.",
+            "Any disputes shall be handled by the competent courts in accordance with applicable law."
           ]
         },
         {
-          "title": "Contact",
+          "title": "6. Updates",
           "content": [
-            "For inquiries, please contact:"
+            "Chronos Gallery reserves the right to update this Legal Notice when necessary. Any revisions will be published on this page."
+          ]
+        },
+        {
+          "title": "7. Contact",
+          "content": [
+            "For inquiries regarding this website or its legal information, please contact:",
+            "shipping@venicevision.com"
+          ]
+        },
+        {
+          "title": "8. Business Operator",
+          "content": [
+            "Chronos Gallery is operated by VENICE VISION READYMADE GARMENTS TRADING L.L.C., a company registered in Dubai, United Arab Emirates."
           ]
         }
       ]
