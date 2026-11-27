@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from "react";
-import { FiTruck, FiEdit2 } from "react-icons/fi";
+import { FiTruck, FiEdit2, FiInfo } from "react-icons/fi";
 import { getAddressesAPI } from "../../api/auth";
 import { COUNTRIES } from "../../utils/countries";
 import { formatMoney, parseAmount } from "../../utils/currency";
@@ -332,7 +332,7 @@ export default function ShippingForm({
             />
           </Field>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-start">
             <Field error={touched.city && fieldErrors.city}>
               <input
                 className={ic("city")}
@@ -362,6 +362,22 @@ export default function ShippingForm({
                 onChange={handleChange}
                 onBlur={handleBlur}
               />
+              {!(touched.postal_code && fieldErrors.postal_code) && !form.postal_code && (
+                <div className="mt-1.5 flex items-start gap-1.5 text-[11px] leading-snug text-gray-500">
+                  <FiInfo size={12} className="mt-[1px] shrink-0 text-[#CBA61F]" />
+                  <p>
+                    No postal code?{" "}
+                    <button
+                      type="button"
+                      onClick={() => setForm((prev) => ({ ...prev, postal_code: "0000" }))}
+                      className="font-semibold text-[#3D1613] underline underline-offset-2 hover:text-[#CBA61F]"
+                    >
+                      Use 0000
+                    </button>{" "}
+                    to continue.
+                  </p>
+                </div>
+              )}
             </Field>
             <Field error={touched.country && fieldErrors.country}>
               <select
