@@ -483,8 +483,6 @@
 // }
 
 
-
-
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { addToCartAPI, fetchCartAPI, removeCartItemAPI } from "../api/cart";
 import { useGuestId } from "./useGuestId";

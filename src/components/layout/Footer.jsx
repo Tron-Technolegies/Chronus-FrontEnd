@@ -104,11 +104,11 @@ const Footer = () => {
 
             <ul className="space-y-4 text-sm opacity-70">
               <li className="flex items-start gap-3">
-                <IoLocationOutline size={18} className="mt-1 shrink-0" />
+                <IoLocationOutline size={18} className="mt- shrink-0" />
                 <span>
                   {t("footer.address_line1")}
-                  <br />
-                  {t("footer.address_line2")}
+                  {/* <br /> */}
+                  {/* {t("footer.address_line2")} */}
                 </span>
               </li>
 
