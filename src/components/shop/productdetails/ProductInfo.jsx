@@ -1550,7 +1550,6 @@ export default function ProductInfo({ product, productSelection }) {
         <div className="space-y-2">
           <p className="text-xs tracking-[0.15em] text-black font-medium ">
             {t("shop.product_info.size")}
-            {isFootwear && " (EU)"}
           </p>
 
           <div className="flex items-center justify-between gap-3">
