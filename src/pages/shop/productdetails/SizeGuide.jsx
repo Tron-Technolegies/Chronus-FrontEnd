@@ -98,7 +98,7 @@ export default function SizeGuide({ selectedSize = null, unavailableSizes = [] }
                     <tr className="border-t border-b border-gray-200">
                         <th className="py-3 px-2 font-normal">Chronos Size</th>
                         <th className="py-3 px-2 font-normal">UK</th>
-                        <th className="py-3 px-2 font-normal">US (Men)</th>
+                        <th className="py-3 px-2 font-normal">US</th>
                     </tr>
                     </thead>
 
