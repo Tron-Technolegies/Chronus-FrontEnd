@@ -44,7 +44,9 @@ const SearchBox = ({ search, setSearch, onSearch, sort, setSort }) => {
           >
             <option value="default">{t("shop.search.sort_default")}</option>
             <option value="price-asc">{t("shop.search.sort_price_asc")}</option>
-            <option value="price-desc">{t("shop.search.sort_price_desc")}</option>
+            <option value="price-desc">
+              {t("shop.search.sort_price_desc")}
+            </option>
             <option value="newest">{t("shop.search.sort_newest")}</option>
           </select>
         </div>

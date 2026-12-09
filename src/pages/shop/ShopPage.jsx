@@ -1405,9 +1405,11 @@ const ShopPage = () => {
           />
         </aside>
 
-        <main className="flex-1">
+        {/* <main className="flex-1"> */}
+        <main className="flex-1 min-w-0">
           {/* Category tabs */}
-          <div className="border-b border-t border-gray-200 px-4 sm:px-6 py-5 overflow-x-auto">
+          {/* <div className="border-b border-t border-gray-200 px-4 sm:px-6 py-5 overflow-x-auto"> */}
+          <div className="border-b border-t border-gray-200 px-4 sm:px-6 py-5 min-w-0">
             <CategoryTabs
               categories={categories}
               activeCategory={activeCategory}

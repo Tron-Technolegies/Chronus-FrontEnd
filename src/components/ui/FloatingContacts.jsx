@@ -9,7 +9,7 @@ export default function FloatingContacts() {
   const location = useLocation();
   const { open } = useCart();
 
-  const WA_NUMBER = "971569778080";
+  const WA_NUMBER = "971561110811";
   const WA_MESSAGE = encodeURIComponent(
     "Hello,\n\nI would like to know more about Chronos Gallery products and services.\n\nThank you.",
   );

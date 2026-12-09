@@ -635,5 +635,39 @@
         }
       ]
     }
-  }
+    },
+    "shippingForm": {
+      "title": "Shipping Information",
+      "select_saved": "Select a Saved Address:",
+      "phone_label": "Phone",
+      "edit": "Edit",
+      "new_address": "Enter a new address",
+      "address_saved": "Address saved.",
+      "address_updated": "Address updated.",
+      "save_failed": "Could not save the address.",
+      "email": "Email Address *",
+      "first_name": "First Name *",
+      "last_name": "Last Name *",
+      "address_line_1": "Street Address 1 *",
+      "address_line_2": "Street Address 2 (Optional)",
+      "city": "City *",
+      "state": "State *",
+      "postal_code": "Postal Code *",
+      "no_postal": "No postal code?",
+      "use_0000": "Use 0000",
+      "to_continue": "to continue.",
+      "country": "Country *",
+      "phone": "Phone Number *",
+      "editing_saved": "Editing saved address",
+      "saving": "SAVING...",
+      "update_address": "UPDATE ADDRESS",
+      "save_address": "SAVE ADDRESS",
+      "cancel": "Cancel",
+      "partners": "Shipping Partners",
+      "loading_options": "Loading shipping options…",
+      "no_options": "No shipping options are available right now. Please try again later.",
+      "days_range": "{{min}} - {{max}} days",
+      "free": "Free",
+      "continue": "CONTINUE TO REVIEW"
+    }
 }
