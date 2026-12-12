@@ -1,5 +1,7 @@
 export const sendEnquiryMessage = (email) => {
-  const phoneNumber = "+971569778080"; 
+  // const phoneNumber = "+971569778080"; 
+  const phoneNumber = "+971561110811"; 
+
 
   const message =
     `Hello,\n\n` +
